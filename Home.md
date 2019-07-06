@@ -1,1 +1,2 @@
-[End-to-End Differentiable Proving]
+* [[End-to-End Differentiable Proving]]
+
